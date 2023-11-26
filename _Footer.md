@@ -1,1 +1,1 @@
-`You need help? Discord Support: https://discord.gg/pj8auQEPJU`
+You need help? Discord Support: https://discord.gg/pj8auQEPJU
