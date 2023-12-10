@@ -29,6 +29,10 @@ After, there is `slotsAmount:`, this is how big you want your GUI to be, (for a 
 
 `right-click-commands:` Any commands that should be executed if item is right clicked (add `exitInventory` to close the gui).
 
+`isPagedGUI:` If the item is a paged GUI button
+
+`page:` The page that will be opened when the item is clicked
+
 ### **DailyItem variables:**
 
 `category:` The category it should get the random item from.
